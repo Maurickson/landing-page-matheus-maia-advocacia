@@ -1,0 +1,65 @@
+.sobre-section {
+  background-color: var(--color-bg);
+  padding: 8rem 0;
+  position: relative;
+  border-top: 1px solid rgba(212, 175, 55, 0.1); /* Subtle gold border */
+}
+
+.sobre-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+.sobre-header {
+  text-align: center;
+  max-width: 800px;
+  margin: 0 auto 5rem;
+}
+
+.sobre-header h2 {
+  font-size: clamp(2.5rem, 4vw, 3.5rem);
+  margin-bottom: 2rem;
+}
+
+.sobre-philosophy {
+  font-size: 1.1rem;
+  color: #ccc;
+  line-height: 1.8;
+}
+
+.areas-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+}
+
+.area-card {
+  background-color: var(--color-card-bg);
+  padding: 3rem 2rem;
+  border-radius: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  transition: transform 0.3s ease, border-color 0.3s ease;
+  height: 100%;
+}
+
+.area-card:hover {
+  transform: translateY(-5px);
+  border-color: rgba(212, 175, 55, 0.3);
+}
+
+.icon-wrapper {
+  margin-bottom: 1.5rem;
+}
+
+.area-card h3 {
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+  color: var(--color-text);
+}
+
+.area-card p {
+  color: #aaa;
+  font-size: 1rem;
+  line-height: 1.6;
+}

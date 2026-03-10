@@ -1,0 +1,85 @@
+.testimonials-section {
+  background-color: #0d0d0d; /* Slightly different shade to break sections */
+  padding: 8rem 0;
+  border-top: 1px solid rgba(212, 175, 55, 0.1);
+}
+
+.testimonials-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+.testimonials-header {
+  margin-bottom: 5rem;
+}
+
+.testimonials-header h2 {
+  font-size: clamp(2rem, 3.5vw, 3rem);
+  margin-bottom: 1rem;
+}
+
+.testimonials-header p {
+  color: #aaa;
+  font-size: 1.1rem;
+}
+
+.testimonials-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 2.5rem;
+}
+
+.testimonial-card {
+  background-color: var(--color-card-bg);
+  padding: 3rem 2.5rem;
+  border-radius: 4px; /* Sharper corners for a serious look */
+  border: 1px solid rgba(212, 175, 55, 0.2); /* Thin gold border */
+  display: flex;
+  flex-direction: column;
+  position: relative;
+}
+
+.quote-icon {
+  opacity: 0.2;
+  margin-bottom: 1.5rem;
+}
+
+.testimonial-quote {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: 1.15rem;
+  line-height: 1.7;
+  color: #e0e0e0;
+  margin-bottom: 2.5rem;
+  flex-grow: 1; /* Pushes author to bottom */
+}
+
+.testimonial-author {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  padding-top: 1.5rem;
+}
+
+.author-info h4 {
+  font-family: var(--font-sans);
+  color: var(--color-text);
+  font-size: 1rem;
+  margin-bottom: 0.2rem;
+}
+
+.author-role {
+  color: #888;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.author-area {
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
